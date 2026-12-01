@@ -138,7 +138,7 @@ def delete_vin():
 
 #main funct to run the program
 def main():
-    print("Welcome to the Smart VIN Decoder!")
+    print("Welcome to Vin Scanner Pro!")
 
     #ask the user for input for their name
     user_name = input("Please enter your name to start your session: ").strip().title()
@@ -147,8 +147,8 @@ def main():
 
     while True: # loop to ask for uer input
         print("\n ~========= Menu =========~")
-        print("1) Decode a VIN")
-        print("2) View Decoded VIN History")
+        print("1) VIN Lookup")
+        print("2) View VIN History")
         print("3) Delete a VIN from History")
         print("4) Exit")
         print("~==========================~") #stylizing the menu
